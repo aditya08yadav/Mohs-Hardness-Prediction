@@ -1,0 +1,4 @@
+-r ../backend/requirements.txt
+xgboost==3.5.0
+catboost==1.2.10
+matplotlib==3.10.7
